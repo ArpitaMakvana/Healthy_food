@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1",
+    "name": "Avocado Salad",
+    "price": 180,
+    "source": "Zomato",
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&q=80&w=400",
+    "rating": 4.5
+  },
+  {
+    "id": "2",
+    "name": "Quinoa Bowl",
+    "price": 220,
+    "source": "Swiggy",
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&q=80&w=400",
+    "rating": 4.8
+  },
+  {
+    "id": "3",
+    "name": "Fruit Platter",
+    "price": 90,
+    "source": "Zomato",
+    "image": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&q=80&w=400",
+    "rating": 4.2
+  },
+  {
+    "id": "4",
+    "name": "Greek Yogurt Parfait",
+    "price": 120,
+    "source": "Swiggy",
+    "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&q=80&w=400",
+    "rating": 4.6
+  },
+  {
+    "id": "5",
+    "name": "Sprouts Salad",
+    "price": 80,
+    "source": "Zomato",
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&q=80&w=400",
+    "rating": 4.3
+  }
+]

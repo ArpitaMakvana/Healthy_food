@@ -1,0 +1,56 @@
+[
+  {
+    "barcode": "8901414000314",
+    "product_name": "Balaji Classic Salted Wafers",
+    "fat": 35.0,
+    "sodium": 650,
+    "fiber": 1.5,
+    "additives": ["Flavor Enhancers", "Anticaking Agent"],
+    "image": "https://images.unsplash.com/photo-1566478989037-eec170784d0b?auto=format&fit=crop&q=80&w=400"
+  },
+  {
+    "barcode": "8901234567890",
+    "product_name": "Quaker Oats (Healthy)",
+    "fat": 7.0,
+    "sodium": 10,
+    "fiber": 10.0,
+    "additives": [],
+    "image": "https://images.unsplash.com/photo-1586444248902-2f64eddf13cf?auto=format&fit=crop&q=80&w=400"
+  },
+  {
+    "barcode": "8901414006002",
+    "product_name": "Balaji Masala Masti",
+    "fat": 32.0,
+    "sodium": 800,
+    "fiber": 2.0,
+    "additives": ["Monosodium Glutamate", "Disodium Guanylate", "Disodium Inosinate"],
+    "image": "https://images.unsplash.com/photo-1613919113640-25732ec5e61f?auto=format&fit=crop&q=80&w=400"
+  },
+  {
+    "barcode": "8901058861214",
+    "product_name": "Paper Boat Aam Panna",
+    "fat": 0.0,
+    "sodium": 120,
+    "fiber": 0.5,
+    "additives": ["Acidity Regulators"],
+    "image": "https://images.unsplash.com/photo-1622597467836-f3285f2131b8?auto=format&fit=crop&q=80&w=400"
+  },
+  {
+    "barcode": "8901764061274",
+    "product_name": "Amul Fresh Milk",
+    "fat": 3.0,
+    "sodium": 50,
+    "fiber": 0.0,
+    "additives": [],
+    "image": "https://images.unsplash.com/photo-1550583724-125581fe2f8a?auto=format&fit=crop&q=80&w=400"
+  },
+  {
+    "barcode": "8901058000101",
+    "product_name": "Britannia Marie Gold",
+    "fat": 12.0,
+    "sodium": 350,
+    "fiber": 1.0,
+    "additives": ["Raising Agents", "Emulsifiers"],
+    "image": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&q=80&w=400"
+  }
+]
